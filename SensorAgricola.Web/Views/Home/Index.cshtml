@@ -1,0 +1,249 @@
+﻿@{
+    ViewData["Title"] = "Generador Agrícola";
+}
+
+<div class="container mt-4">
+
+    <h1 class="text-center">
+         Generador de Datos Agrícolas
+    </h1>
+
+    <p class="text-center text-muted">
+        Simulación de lecturas de sensores agrícolas
+    </p>
+
+    <hr />
+
+    <div class="row">
+
+        <div class="col-md-6">
+
+            <div class="card p-4 shadow">
+
+                <h3>Envío individual</h3>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Parcela
+                    </label>
+
+                    <select id="parcelaIndividual"
+                            class="form-select">
+
+                        <option value="">
+                            Aleatoria
+                        </option>
+
+                        <option value="P001">
+                            P001 - Tomate
+                        </option>
+
+                        <option value="P002">
+                            P002 - Maíz
+                        </option>
+
+                        <option value="P003">
+                            P003 - Café
+                        </option>
+
+                        <option value="P004">
+                            P004 - Sorgo
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Tipo de medición
+                    </label>
+
+                    <select id="tipoIndividual"
+                            class="form-select">
+
+                        <option value="">
+                            Aleatorio
+                        </option>
+
+                        <option value="temperatura">
+                            Temperatura
+                        </option>
+
+                        <option value="humedad">
+                            Humedad
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Escenario
+                    </label>
+
+                    <select id="escenarioIndividual"
+                            class="form-select">
+
+                        <option value="normal">
+                            Normal
+                        </option>
+
+                        <option value="ola_calor">
+                            Ola de calor
+                        </option>
+
+                        <option value="sequia">
+                            Sequía
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button class="btn btn-primary w-100"
+                        onclick="generarLectura()">
+
+                    Generar lectura
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-6">
+
+            <div class="card p-4 shadow">
+
+                <h3>Envío masivo</h3>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Cantidad de lecturas
+                    </label>
+
+                    <input id="cantidad"
+                           type="number"
+                           class="form-control"
+                           value="1000"
+                           min="1"
+                           max="100000" />
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Parcela
+                    </label>
+
+                    <select id="parcelaLote"
+                            class="form-select">
+
+                        <option value="">
+                            Aleatoria
+                        </option>
+
+                        <option value="P001">
+                            P001 - Tomate
+                        </option>
+
+                        <option value="P002">
+                            P002 - Maíz
+                        </option>
+
+                        <option value="P003">
+                            P003 - Café
+                        </option>
+
+                        <option value="P004">
+                            P004 - Sorgo
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Tipo de medición
+                    </label>
+
+                    <select id="tipoLote"
+                            class="form-select">
+
+                        <option value="">
+                            Aleatorio
+                        </option>
+
+                        <option value="temperatura">
+                            Temperatura
+                        </option>
+
+                        <option value="humedad">
+                            Humedad
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Escenario
+                    </label>
+
+                    <select id="escenarioLote"
+                            class="form-select">
+
+                        <option value="normal">
+                            Normal
+                        </option>
+
+                        <option value="ola_calor">
+                            Ola de calor
+                        </option>
+
+                        <option value="sequia">
+                            Sequía
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button class="btn btn-success w-100"
+                        onclick="generarLote()">
+
+                    Generar lote
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="card mt-4 p-4 shadow">
+
+        <h3>Resultado</h3>
+
+        <pre id="resultado"
+             style="max-height:400px; overflow:auto;">
+Esperando generación...
+        </pre>
+
+    </div>
+
+</div>

@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SensorAgricola.Api\\SensorAgricola.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SensorAgricola.Web\\SensorAgricola.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SensorAgricola.Worker\\SensorAgricola.Worker.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
